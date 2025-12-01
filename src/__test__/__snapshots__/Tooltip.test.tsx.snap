@@ -1,0 +1,41 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Tooltip > should match snapshot with left position 1`] = `
+<div>
+  <div
+    class="absolute -top-9 z-50 animate-fade-in 
+        left-[18px] -translate-x-1/2
+        false
+      }"
+  >
+    <div
+      class="bg-dark-gray text-light-gray px-2 py-1 rounded-lg text-xs whitespace-nowrap shadow-xl"
+    >
+      Test message
+    </div>
+    <div
+      class="absolute left-1/2 -translate-x-1/2 bottom-[-4px] border-x-8 border-t-4 border-x-transparent border-t-dark-gray"
+    />
+  </div>
+</div>
+`;
+
+exports[`Tooltip > should match snapshot with right position 1`] = `
+<div>
+  <div
+    class="absolute -top-9 z-50 animate-fade-in 
+        false
+        right-[18px] translate-x-1/2
+      }"
+  >
+    <div
+      class="bg-dark-gray text-light-gray px-2 py-1 rounded-lg text-xs whitespace-nowrap shadow-xl"
+    >
+      Test message
+    </div>
+    <div
+      class="absolute left-1/2 -translate-x-1/2 bottom-[-4px] border-x-8 border-t-4 border-x-transparent border-t-dark-gray"
+    />
+  </div>
+</div>
+`;

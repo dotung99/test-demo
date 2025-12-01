@@ -1,0 +1,103 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`ValueSelector > should match snapshot 1`] = `
+<div>
+  <div
+    class="flex items-center justify-between h-9 w-[248px] gap-2"
+  >
+    <label
+      class="text-light-gray"
+    >
+      Value
+    </label>
+    <div
+      class="flex items-center w-[140px] h-9 group focus-within:ring-2 focus-within:ring-border-color rounded-lg relative"
+    >
+      <div>
+        <button
+          class="flex items-center justify-center transition w-9 h-9 hover:bg-dark-gray-hover peer-hover:bg-button-active rounded-s-lg bg-dark-gray"
+        >
+          <img
+            alt="Decrease"
+            height="20"
+            src="/assets/dash.svg"
+            style="filter: brightness(0) saturate(0%) invert(98%);"
+            width="20"
+          />
+        </button>
+      </div>
+      <input
+        class="peer bg-dark-gray hover:bg-dark-gray-hover text-light-gray w-[68px] h-9 text-center outline-none
+          [&::-webkit-inner-spin-button]:appearance-none
+          [&::-webkit-outer-spin-button]:appearance-none"
+        type="text"
+        value="1"
+      />
+      <div>
+        <button
+          class="flex items-center justify-center transition w-9 h-9 hover:bg-dark-gray-hover peer-hover:bg-button-active rounded-e-lg bg-dark-gray"
+        >
+          <img
+            alt="Increase"
+            height="20"
+            src="/assets/plus.svg"
+            style="filter: brightness(0) saturate(0%) invert(98%);"
+            width="20"
+          />
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;
+
+exports[`ValueSelector > should match snapshot with different value 1`] = `
+<div>
+  <div
+    class="flex items-center justify-between h-9 w-[248px] gap-2"
+  >
+    <label
+      class="text-light-gray"
+    >
+      Value
+    </label>
+    <div
+      class="flex items-center w-[140px] h-9 group focus-within:ring-2 focus-within:ring-border-color rounded-lg relative"
+    >
+      <div>
+        <button
+          class="flex items-center justify-center transition w-9 h-9 hover:bg-dark-gray-hover peer-hover:bg-button-active rounded-s-lg bg-dark-gray"
+        >
+          <img
+            alt="Decrease"
+            height="20"
+            src="/assets/dash.svg"
+            style="filter: brightness(0) saturate(0%) invert(98%);"
+            width="20"
+          />
+        </button>
+      </div>
+      <input
+        class="peer bg-dark-gray hover:bg-dark-gray-hover text-light-gray w-[68px] h-9 text-center outline-none
+          [&::-webkit-inner-spin-button]:appearance-none
+          [&::-webkit-outer-spin-button]:appearance-none"
+        type="text"
+        value="50"
+      />
+      <div>
+        <button
+          class="flex items-center justify-center transition w-9 h-9 hover:bg-dark-gray-hover peer-hover:bg-button-active rounded-e-lg bg-dark-gray"
+        >
+          <img
+            alt="Increase"
+            height="20"
+            src="/assets/plus.svg"
+            style="filter: brightness(0) saturate(0%) invert(98%);"
+            width="20"
+          />
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+`;

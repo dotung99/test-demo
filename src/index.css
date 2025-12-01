@@ -1,1 +1,11 @@
 @import "tailwindcss";
+
+@theme {
+  --color-dark-gray: #212121;
+  --color-dark-gray-hover: #3B3B3B;
+  --color-light-gray: #F9F9F9;
+  --color-light-gray-text: #AAAAAA;
+  --color-button-active: #424242;
+  --color-border-color: #3C67FF;
+  --color-dark-gray-2: #151515;
+}

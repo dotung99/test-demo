@@ -1,0 +1,44 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`UnitButton > should match snapshot when disabled 1`] = `
+<div>
+  <button
+    class="flex items-center justify-center transition w-[67px] h-8 rounded-md text-light-gray-text"
+    disabled=""
+  >
+    %
+  </button>
+</div>
+`;
+
+exports[`UnitButton > should match snapshot with icon variant 1`] = `
+<div>
+  <button
+    class="flex items-center justify-center transition w-9 h-9 hover:bg-dark-gray-hover peer-hover:bg-button-active"
+  >
+    <span>
+      Icon
+    </span>
+  </button>
+</div>
+`;
+
+exports[`UnitButton > should match snapshot with toggle variant and active 1`] = `
+<div>
+  <button
+    class="flex items-center justify-center transition w-[67px] h-8 rounded-md bg-button-active text-light-gray"
+  >
+    %
+  </button>
+</div>
+`;
+
+exports[`UnitButton > should match snapshot with toggle variant and inactive 1`] = `
+<div>
+  <button
+    class="flex items-center justify-center transition w-[67px] h-8 rounded-md text-light-gray-text"
+  >
+    px
+  </button>
+</div>
+`;
